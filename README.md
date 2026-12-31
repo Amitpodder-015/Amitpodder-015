@@ -2,10 +2,6 @@
 
 <img src="assets/banner.svg" alt="Amit Kumar Podder - GitHub Banner" width="100%"/>
 
-<br/>
-
-**[GitHub](https://github.com/Amitpodder-015)** &nbsp;·&nbsp; **[Email](mailto:amitpodder776@gmail.com)**
-
 </div>
 
 ## 🚀 | Featured Projects
@@ -45,13 +41,3 @@ next_goals:  Open Source Contributions (GSoC 2027) & Global Competitions
   <a href="https://code.visualstudio.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="46" height="46" alt="VS Code" title="VS Code"/></a> &nbsp;
   <a href="https://www.kernel.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="46" height="46" alt="Linux" title="Linux"/></a>
 </p>
-
-## 📫 | Let's Connect
-
-<div align="center">
-
-Open to collaborating on **Open Source**, **Embedded Systems / IoT**, and **Software Engineering** projects.
-
-**[Follow on GitHub](https://github.com/Amitpodder-015)** &nbsp;|&nbsp; **[Email Me](mailto:amitpodder776@gmail.com)**
-
-</div>
