@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111b2e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="257" rx="15" fill="none" stroke="#30363d" stroke-width="2"/>
+  <circle cx="1050" cy="40" r="140" fill="#1f6feb" opacity="0.12"/>
+  <circle cx="150" cy="230" r="120" fill="#38bdf8" opacity="0.10"/>
+  <rect x="80" y="64" width="64" height="4" rx="2" fill="url(#accent)"/>
+  <text x="80" y="126" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5">Amit Kumar Podder</text>
+  <text x="80" y="168" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20">ICE Undergrad @ BAUET  |  C++ · Python · Embedded Systems · 3D Web</text>
+  <rect x="80" y="196" width="1040" height="1" fill="#30363d"/>
+  <text x="80" y="226" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">@Amitpodder-015  ·  Bangladesh  ·  Building for Open Source &amp; Global Competitions</text>
+</svg>
